@@ -1,0 +1,15 @@
+{
+  "name": "snapapp",
+  "version": "1.0.0",
+  "description": "Snap-like application",
+  "main": "backend/src/server.ts",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix frontend run build && npm --prefix backend run build",
+    "start": "npm --prefix backend start"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
